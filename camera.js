@@ -15,4 +15,4 @@ const Cam={stream:null,cfg:null,loop:0,
  sample(){const c=this.cfg;this.close();c.sample();},
  stop(){clearInterval(this.loop);if(this.stream)this.stream.getTracks().forEach(t=>t.stop());this.stream=null;},
  close(){this.stop();const e=document.getElementById('camera');if(e)e.remove();}};
-const camPanel=({icon,title,text,buttons})=>`<div class="app" style="color:var(--text-default);min-height:100%">${Bar({title:'Camera',back:'cam-close',sub:''})}<div class="content narrow mid" data-fill><div class="col g16" style="width:100%;max-width:420px">${Ic(icon,'act')}${T('title',title)}${T('body-l mut',text)}</div></div><div class="narrow"><div class="foot">${buttons}</div></div></div>`;
+const camPanel=({icon,title,text,buttons})=>`<div class="app" style="color:var(--text-default);min-height:100%">${Bar({title:'Camera',back:'cam-close',sub:''})}<div class="content narrow mid" data-fill><div class="col g16" style="width:100%;max-width:420px">${Ic(icon,'agr')}${T('title',title)}${T('body-l mut',text)}</div></div><div class="narrow"><div class="foot">${buttons}</div></div></div>`;

@@ -8,6 +8,7 @@ A working prototype for valet parking by Manali Gupta: a valet app, a guest link
 | `together.html` | All three views side by side, for large screens |
 | `handover.html` | Every screen with how it works, edge cases and what was left for later |
 | `system.html` | Colours, type, icons and components |
+| `valet-prototype.html` | The prototype in one file. Download it and open it, no server needed |
 
 ## Run it
 
@@ -42,10 +43,15 @@ Then open `http://localhost:8000`. The camera only works on `localhost` or an `h
 
 | Width | Layout |
 | --- | --- |
-| Under 700 px | Cards and bottom tabs |
-| 700 to 1279 px | Table and top tabs |
-| 1280 px and up | Table, top tabs and the list of valets |
+| Under 700 px | One column and bottom tabs |
+| 700 to 1023 px | Two columns and bottom tabs |
+| 1024 px and up | Side tabs, live map next to the waiting cars |
+
+On a screen wider than 900 px, the valet and guest views open inside a phone, with the whole journey on the left and notes on the right.
 
 ## Credits
 
-Icons: [Feather](https://feathericons.com), MIT licence. Typeface: [Be Vietnam Pro](https://fonts.google.com/specimen/Be+Vietnam+Pro), SIL Open Font Licence.
+- Icons: [Feather](https://feathericons.com), MIT licence.
+- Typeface: [Be Vietnam Pro](https://fonts.google.com/specimen/Be+Vietnam+Pro), SIL Open Font Licence.
+- Car pictures: rendered from [Car Concept](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept), Khronos glTF Sample Assets, by Darmstadt Graphics Group and Eric Chadwick, based on a model by Unity Fan. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: recoloured, logos removed, scratch added.
+- Portraits: [Notionists](https://www.dicebear.com/styles/notionists/) by Zoish, through DiceBear, CC0.

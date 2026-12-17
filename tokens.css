@@ -4,13 +4,14 @@
 @font-face{font-family:"Be Vietnam Pro";font-weight:700;font-display:swap;src:url(fonts/be-vietnam-pro-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:"Be Vietnam Pro";font-weight:800;font-display:swap;src:url(fonts/be-vietnam-pro-latin-800-normal.woff2) format("woff2")}
 :root{
-  --brand-green:#23AD5E;--action-default:#157A42;--action-tint:#E6F6EC;--action-text:#0F5E33;
-  --bg-canvas:#F6F9FC;--bg-surface:#FFFFFF;--bg-navy:#2C3E50;
-  --text-default:#1C1C1C;--text-muted:#56616F;--text-on-dark:#FFFFFF;
-  --border-default:#D5DDE6;
-  --alert-default:#B3261E;--alert-tint:#FCEBE9;--alert-text:#8C1D18;
-  --agreed-tint:#FFF3DC;--agreed-text:#7A4A00;
-  --info-tint:#E8F1FB;--info-text:#1A4F8C;
-  --radius-small:8px;--radius-medium:12px;--radius-large:16px;
+  --brand-green:#23AD5E;--action-default:#157A42;--action-tint:#DFF5E8;--action-text:#0F5E33;
+  --bg-canvas:#F3F5F7;--bg-surface:#FFFFFF;--bg-navy:#12202D;--bg-navy-soft:#1E3343;
+  --text-default:#14181C;--text-muted:#56616F;--text-on-dark:#FFFFFF;--text-on-dark-muted:#A9BBC9;
+  --border-default:#DDE3E9;
+  --alert-default:#C6321F;--alert-tint:#FFE7E1;--alert-text:#8F1F10;
+  --accent-amber:#FFB238;--agreed-tint:#FFF0D2;--agreed-text:#6B4100;
+  --info-tint:#E4EDFF;--info-text:#1F48A8;
+  --violet-default:#7A5AF8;--violet-tint:#ECE7FF;--violet-text:#4B32B8;
+  --radius-small:12px;--radius-medium:20px;--radius-large:28px;
   --pb:0px;
 }

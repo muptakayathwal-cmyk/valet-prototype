@@ -1,7 +1,7 @@
 /* Design tokens. Names match the Figma variables one to one. */
-@font-face{font-family:"Be Vietnam Pro";font-weight:400;font-display:swap;src:url(fonts/be-vietnam-pro-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Be Vietnam Pro";font-weight:500;font-display:swap;src:url(fonts/be-vietnam-pro-latin-500-normal.woff2) format("woff2")}
-@font-face{font-family:"Be Vietnam Pro";font-weight:600;font-display:swap;src:url(fonts/be-vietnam-pro-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Biryani";font-weight:300;font-display:swap;ascent-override:101%;descent-override:26%;line-gap-override:0%;src:url(fonts/biryani-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Biryani";font-weight:400;font-display:swap;ascent-override:101%;descent-override:26%;line-gap-override:0%;src:url(fonts/biryani-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Biryani";font-weight:600;font-display:swap;ascent-override:101%;descent-override:26%;line-gap-override:0%;src:url(fonts/biryani-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Doto";font-weight:900;font-display:swap;src:url(fonts/doto-latin-900-normal.woff2) format("woff2")}
 :root{
   --brand-green:#23AD5E;--action-default:#157A42;--action-tint:#E5F5EB;--action-text:#0F5E33;

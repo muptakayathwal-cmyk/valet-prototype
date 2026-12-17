@@ -2,7 +2,7 @@
 // [id, title, who and device, how it works, covered edge cases, left for later]
 window.NOTES={
  sections:[
-  ['Valet, phone',['v1','v2','v3','v3b','v4','v5','v6','v7','v8','v9','v10','v11','v12','v13','v14']],
+  ['Valet, phone',['v1','v2','v3','v3b','v4','v5','v6','v7','v8','v9','v10','v11','v12','v13','v14','v15','v16']],
   ['Guest, phone link',['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10']],
   ['Valet manager, tablet',['m1','m2','m3','m4']],
   ['Valet manager, desktop and mini PC',['d1','d2','n1']],
@@ -24,6 +24,8 @@ window.NOTES={
  v12:['I need help','Valet',['One tap sends a help request to the manager.','It is a request, not a report against anyone.'],['The manager sees who held the key last.'],['A photo or voice note with the request.']],
  v13:['Guest has a problem','Valet',['Opens from the handover screen. It sends the guest the report link, so the issue starts in the guest\u2019s own words.','Says what happens next, so the valet can calm the guest.'],['Guest has no phone: the manager comes over and enters it for them.','Link sent already: the button lets the valet send it again.'],['Show the link as a code to scan.']],
  v14:['An issue on your car','Valet',['Shows on My jobs when a guest reports a car this valet parked or returned.','One clear next step: stay with the guest. The valet sees the same photos as the manager.','If the manager picks Fix it now and sends this valet, the job shows here.'],['Another valet parked the car: both names show, and the app never says who is to blame.','Settled: the valet clears it from the list.'],['Let the valet add their side. Left out so it does not become an argument.']],
+ v15:['Issues on my cars','Valet',['The second tab. Every issue on a car this valet parked or returned, with where it is on its path.','The number on the tab shows how many are still open.'],['No issues: says so, with nothing to do.'],['A short note from the valet that goes to the manager.']],
+ v16:['Profile and menu','Valet',['The picture at the end of the bottom bar opens it. It grows out of the bar, so it is clear where it came from.','Shows the shift and ID, then every place the valet can go.'],['Tap outside, or the cross, to close it.','The guest and the manager get the same menu with their own places.'],['Switch between locations for valets who cover two sites.']],
  g1:['Confirm the photos','Guest',['Opens from a link. No app and no sign in.','Yes, looks right marks the photos as agreed at arrival.'],['Something looks wrong: asks the valet manager for new photos.','Guest never confirms: photos stay, tagged Not confirmed yet.'],['More languages.','A reminder message after 10 minutes.']],
  g2:['Car is parked','Guest',['The page works as the ticket. It shows the time, the fee and the car\u2019s history.','Bring my car is the main button. Report an issue is always there.'],['Phone battery dies: the manager can find the car by plate.'],['Share the link with someone else collecting the car.']],
  g3:['Ask for the car','Guest',['Pick where and when. The wait time is shown before asking.'],['Not ready yet: choose 10 or 20 minutes later.'],['A wait time worked out from real data.','Cancel or change the request.']],
@@ -41,7 +43,7 @@ window.NOTES={
  d1:['Dashboard, desktop','Valet manager',['Same board with the valets on shift beside the map.','From 1024 px wide the side panel shows the profile, shift and ID. It collapses to icons.'],['Very long list: the list scrolls and the top bar stays.'],['Keyboard shortcuts.']],
  d2:['Settle an issue, desktop','Valet manager',['Same layout as the tablet with more room. No new things to learn.'],['Short window: the send button stays at the bottom.'],['Two issues side by side.']],
  n1:['Dashboard, mini PC','Valet manager',['1280 by 720. The same desktop layout fits a small screen at the stand.'],['Small height: the numbers and the first waiting cars are still visible.'],['A wall display with larger text.']],
- p1:['Dashboard, phone','Valet manager',['For when the manager walks around. The same numbers, waiting cars and map in one column. Tabs move to the bottom.'],['Search and filters work the same way.'],['Swipe to assign.']],
+ p1:['Dashboard, phone','Valet manager',['For when the manager walks around. The same numbers, waiting cars and map in one column. One bar at the bottom holds the tabs and the profile menu.'],['Search and filters work the same way.'],['Swipe to assign.']],
  p2:['Issues, phone','Valet manager',['The list comes first. Tapping an issue opens it.'],['Nothing open: says nothing needs you right now.'],['A message to the phone for every new issue.']],
  p3:['Settle an issue, phone','Valet manager',['Same order as the tablet, in one column.','Send answer to guest stays at the bottom while scrolling.'],['Long history: the last six events are shown.'],['Full history on a separate page.']],
  p4:['Money, phone','Valet manager',['Totals turn into a list, so long amounts fit.'],['Cash not counted yet: a reminder for the end of the shift.'],['Share the total with the parking manager.']]},

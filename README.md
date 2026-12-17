@@ -43,8 +43,8 @@ Then open `http://localhost:8000`. The camera only works on `localhost` or an `h
 
 | Width | Layout |
 | --- | --- |
-| Under 700 px | One column and bottom tabs |
-| 700 to 1023 px | Two columns and bottom tabs |
+| Under 700 px | One column and one bottom bar |
+| 700 to 1023 px | Two columns and one bottom bar |
 | 1024 px and up | Side panel that collapses to icons, dense dashboard with the live map |
 
 Designed at: phone 360 x 800 (Android Large), tablet 1280 x 800, mini PC 1280 x 720, desktop 1440 x 1024.
@@ -53,11 +53,17 @@ On a screen wider than 900 px, the valet and guest views open inside a phone, wi
 
 ## Look
 
-Soft grey surfaces, thin type and the car as the hero. Green is the only brand colour, with one gradient card for what matters most right now. Red is kept for real problems. Type is Be Vietnam Pro in 12, 14, 16, 20, 24 and 32 px, in regular and medium. Doto, a dotted face, is used only for live numbers.
+Soft grey surfaces, thin type and the car as the hero. Green is the only brand colour, with one gradient card for what matters most right now. Red is kept for real problems. Type is Biryani in 12, 14, 16, 20, 24 and 32 px, in light, regular and semi bold. Doto, a dotted face, is used only for live numbers.
+
+Phone screens have one navigation, at the bottom. The current tab is a black pill with its name, the profile picture opens the menu, and the back button sits next to the main button. The bar and the second buttons are frosted glass.
+
+## Motion
+
+Things arrive slightly blurred and settle from the top down. The black pill stretches from one tab to the next. Live numbers roll to their value, and bars grow. On tablet and desktop the side panel springs open and its labels come into focus. All of it is off for people who ask their device for less motion.
 
 ## Credits
 
 - Icons: [Feather](https://feathericons.com), MIT licence.
-- Typeface: [Be Vietnam Pro](https://fonts.google.com/specimen/Be+Vietnam+Pro), SIL Open Font Licence. Numbers: [Doto](https://fonts.google.com/specimen/Doto), SIL Open Font Licence.
+- Typeface: [Biryani](https://fonts.google.com/specimen/Biryani), SIL Open Font Licence. Numbers: [Doto](https://fonts.google.com/specimen/Doto), SIL Open Font Licence.
 - Car pictures: rendered from [Car Concept](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept), Khronos glTF Sample Assets, by Darmstadt Graphics Group and Eric Chadwick, based on a model by Unity Fan. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: recoloured, logos removed, scratch added.
 - Portraits: [Notionists](https://www.dicebear.com/styles/notionists/) by Zoish, through DiceBear, CC0.

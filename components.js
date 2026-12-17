@@ -8,7 +8,7 @@ const Ic=(n,cls='',x='')=>`<i class="ic ${cls}" data-c="Icon/${n}" aria-hidden="
 const spacer='<div class="grow" data-spacer></div>';
 const PICS=window.PICS||{};const pic=s=>PICS[s]||s;
 /* Pictures */
-const CarImg=(k,w,h,cls='',view='')=>`<div class="cimg ${cls}" style="width:${w}${typeof w==='number'?'px':''};height:${h}px;background-image:url('${pic(`img/${view==='top'?'top':'car'}-${k}${view&&view!=='top'?'-'+view:''}.webp`)}')" data-img="${view==='top'?'top':'car'}-${k}${view&&view!=='top'?'-'+view:''}" data-fit role="img" aria-label="${k} car"></div>`;
+const CarImg=(k,w,h,cls='',view='')=>{if(k!=='orange'&&view!=='top')view='';return `<div class="cimg ${cls}" style="width:${w}${typeof w==='number'?'px':''};height:${h}px;background-image:url('${pic(`img/${view==='top'?'top':'car'}-${k}${view&&view!=='top'?'-'+view:''}.webp`)}')" data-img="${view==='top'?'top':'car'}-${k}${view&&view!=='top'?'-'+view:''}" data-fit role="img" aria-label="${k} car"></div>`;};
 const Avatar=(n,s=44)=>`<div class="av" style="width:${s}px;height:${s}px;background-image:url('${pic(`img/av-${n.toLowerCase()}.svg`)}')" data-img="av-${n.toLowerCase()}" role="img" aria-label="${esc(n)}"></div>`;
 const Plate=(no,sm)=>`<span class="plt${sm?' sm':''}"${dc('Number plate','Size='+(sm?'Small':'Large'),{Number:no})}><i class="ind" style="font-style:normal">IND</i><span class="no" data-prop="Number">${esc(no)}</span></span>`;
 const ChipIcon=(icon,tint,cls)=>`<span class="chipic tint-${tint}"${dc('Icon chip','Tint='+tint,{Icon:icon})}>${Ic(icon,cls||{sky:'inf',mint:'act',amber:'agr',coral:'ale',violet:'vio'}[tint],'data-swap="Icon"')}</span>`;

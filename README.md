@@ -53,11 +53,11 @@ On a screen wider than 900 px, the valet and guest views open inside a phone, wi
 
 ## Look
 
-Green is the only brand colour. Black and grey do the rest, and red is kept for real problems. Type is Be Vietnam Pro in 12, 14, 16, 18, 20, 24 and 32 px, in regular, medium and semi bold.
+Soft grey surfaces, thin type and the car as the hero. Green is the only brand colour, with one gradient card for what matters most right now. Red is kept for real problems. Type is Be Vietnam Pro in 12, 14, 16, 20, 24 and 32 px, in regular and medium. Doto, a dotted face, is used only for live numbers.
 
 ## Credits
 
 - Icons: [Feather](https://feathericons.com), MIT licence.
-- Typeface: [Be Vietnam Pro](https://fonts.google.com/specimen/Be+Vietnam+Pro), SIL Open Font Licence.
+- Typeface: [Be Vietnam Pro](https://fonts.google.com/specimen/Be+Vietnam+Pro), SIL Open Font Licence. Numbers: [Doto](https://fonts.google.com/specimen/Doto), SIL Open Font Licence.
 - Car pictures: rendered from [Car Concept](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept), Khronos glTF Sample Assets, by Darmstadt Graphics Group and Eric Chadwick, based on a model by Unity Fan. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: recoloured, logos removed, scratch added.
 - Portraits: [Notionists](https://www.dicebear.com/styles/notionists/) by Zoish, through DiceBear, CC0.

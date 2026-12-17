@@ -1,0 +1,16 @@
+/* Design tokens. Names match the Figma variables one to one. */
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;font-display:swap;src:url(fonts/be-vietnam-pro-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;font-display:swap;src:url(fonts/be-vietnam-pro-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:700;font-display:swap;src:url(fonts/be-vietnam-pro-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:800;font-display:swap;src:url(fonts/be-vietnam-pro-latin-800-normal.woff2) format("woff2")}
+:root{
+  --brand-green:#23AD5E;--action-default:#157A42;--action-tint:#E6F6EC;--action-text:#0F5E33;
+  --bg-canvas:#F6F9FC;--bg-surface:#FFFFFF;--bg-navy:#2C3E50;
+  --text-default:#1C1C1C;--text-muted:#56616F;--text-on-dark:#FFFFFF;
+  --border-default:#D5DDE6;
+  --alert-default:#B3261E;--alert-tint:#FCEBE9;--alert-text:#8C1D18;
+  --agreed-tint:#FFF3DC;--agreed-text:#7A4A00;
+  --info-tint:#E8F1FB;--info-text:#1A4F8C;
+  --radius-small:8px;--radius-medium:12px;--radius-large:16px;
+  --pb:0px;
+}

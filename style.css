@@ -162,3 +162,4 @@ button:disabled{cursor:not-allowed}
 .lhero .lane{z-index:0}.lhero .lin{z-index:1}@media(max-width:899px){.lhero .lane{display:none}}
 .hero>:not(.lane){position:relative;z-index:1}
 .lhero{color:#fff}a.btn{text-decoration:none}
+.lhero .lin{position:relative}

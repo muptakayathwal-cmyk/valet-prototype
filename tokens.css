@@ -1,17 +1,13 @@
 /* Design tokens. Names match the Figma variables one to one. */
 @font-face{font-family:"Be Vietnam Pro";font-weight:400;font-display:swap;src:url(fonts/be-vietnam-pro-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;font-display:swap;src:url(fonts/be-vietnam-pro-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Be Vietnam Pro";font-weight:600;font-display:swap;src:url(fonts/be-vietnam-pro-latin-600-normal.woff2) format("woff2")}
-@font-face{font-family:"Be Vietnam Pro";font-weight:700;font-display:swap;src:url(fonts/be-vietnam-pro-latin-700-normal.woff2) format("woff2")}
-@font-face{font-family:"Be Vietnam Pro";font-weight:800;font-display:swap;src:url(fonts/be-vietnam-pro-latin-800-normal.woff2) format("woff2")}
 :root{
-  --brand-green:#23AD5E;--action-default:#157A42;--action-tint:#DFF5E8;--action-text:#0F5E33;
-  --bg-canvas:#F3F5F7;--bg-surface:#FFFFFF;--bg-navy:#12202D;--bg-navy-soft:#1E3343;
-  --text-default:#14181C;--text-muted:#56616F;--text-on-dark:#FFFFFF;--text-on-dark-muted:#A9BBC9;
-  --border-default:#DDE3E9;
-  --alert-default:#C6321F;--alert-tint:#FFE7E1;--alert-text:#8F1F10;
-  --accent-amber:#FFB238;--agreed-tint:#FFF0D2;--agreed-text:#6B4100;
-  --info-tint:#E4EDFF;--info-text:#1F48A8;
-  --violet-default:#7A5AF8;--violet-tint:#ECE7FF;--violet-text:#4B32B8;
-  --radius-small:12px;--radius-medium:20px;--radius-large:28px;
+  --brand-green:#23AD5E;--action-default:#157A42;--action-tint:#E5F5EB;--action-text:#0F5E33;
+  --bg-ink:#141716;--bg-ink-soft:#2A2F2D;--bg-canvas:#F4F5F5;--bg-muted:#EBEDEC;--bg-surface:#FFFFFF;
+  --text-default:#141716;--text-muted:#5B6361;--text-on-dark:#FFFFFF;--text-on-dark-muted:#AEB6B3;
+  --border-default:#DDE1DF;--border-strong:#8A9290;
+  --alert-default:#C6321F;--alert-tint:#FCEAE6;--alert-text:#8F1F10;
+  --radius-small:10px;--radius-medium:16px;--radius-large:24px;
   --pb:0px;
 }

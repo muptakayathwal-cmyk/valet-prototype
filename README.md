@@ -45,9 +45,15 @@ Then open `http://localhost:8000`. The camera only works on `localhost` or an `h
 | --- | --- |
 | Under 700 px | One column and bottom tabs |
 | 700 to 1023 px | Two columns and bottom tabs |
-| 1024 px and up | Side tabs, live map next to the waiting cars |
+| 1024 px and up | Side panel that collapses to icons, dense dashboard with the live map |
+
+Designed at: phone 360 x 800 (Android Large), tablet 1280 x 800, mini PC 1280 x 720, desktop 1440 x 1024.
 
 On a screen wider than 900 px, the valet and guest views open inside a phone, with the whole journey on the left and notes on the right.
+
+## Look
+
+Green is the only brand colour. Black and grey do the rest, and red is kept for real problems. Type is Be Vietnam Pro in 12, 14, 16, 18, 20, 24 and 32 px, in regular, medium and semi bold.
 
 ## Credits
 

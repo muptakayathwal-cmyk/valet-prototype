@@ -2,7 +2,7 @@
 <body><div class="trio" id="t"></div>
 <script>
 /* Three live views that share the same data. Scaled to fit the window. */
-const V=[['Valet, phone','valet',390,800],['Guest, phone','guest',390,800],['Valet manager, tablet','manager',1024,800]];
+const V=[['Valet, phone','valet',360,800],['Guest, phone','guest',360,800],['Valet manager, tablet','manager',1024,800]];
 function fit(){const s=Math.min(1,(innerWidth-48-48)/V.reduce((a,v)=>a+v[2],0),(innerHeight-48-40)/800);document.querySelectorAll('.box').forEach((b,i)=>{b.style.width=V[i][2]*s+'px';b.style.height=V[i][3]*s+'px';b.firstChild.style.transform=`scale(${s})`;});}
 t.innerHTML=V.map(v=>`<figure><figcaption>${v[0]}</figcaption><div class="box" style="overflow:hidden;border-radius:16px"><iframe title="${v[0]}" allow="camera" src="index.html?clean=1#${v[1]}" width="${v[2]}" height="${v[3]}" style="transform-origin:0 0"></iframe></div></figure>`).join('');fit();addEventListener('resize',fit);
 </script></body></html>

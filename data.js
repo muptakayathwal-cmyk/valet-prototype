@@ -1,5 +1,5 @@
 /* Sample data and shared state. Everything stays in this browser (localStorage). */
-const KEY='valet-prototype-v2', HERO='KA 05 MR 4182', FEE=150, LIMIT=2000, MIN=60000;
+const KEY='valet-prototype-v3', HERO='KA 05 MR 4182', FEE=150, LIMIT=2000, MIN=60000;
 const now=()=>Date.now();
 const clock=t=>new Date(t).toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit',hour12:true}).toLowerCase().replace(/\u202f|\u00a0/g,' ');
 const mins=t=>Math.max(0,Math.round((now()-t)/MIN));
@@ -9,14 +9,14 @@ const SIDES=['Front','Right side','Rear','Left side'];
 const SAMPLE={'Front':'img/front.jpg','Right side':'img/right.jpg','Rear':'img/rear.jpg','Left side':'img/left.jpg'}, CLOSE='img/close-arrival.jpg', SCRATCH='img/close-now.jpg';
 const IMG={'Front':'front','Right side':'right','Rear':'rear','Left side':'left'};
 const ISSUES=[
- {k:'damage',tint:'coral',label:'My car is damaged',icon:'alert-triangle',best:'refund',ask:'Where is the mark?',photo:1},
- {k:'late',tint:'amber',label:'My car is taking too long',icon:'clock',best:'fix',ask:'Anything we should know?'},
- {k:'wrong',tint:'sky',label:'This is not my car',icon:'repeat',best:'fix',ask:'What did we bring you?'},
- {k:'key',tint:'violet',label:'My key is missing',icon:'key',best:'fix',ask:'Anything we should know?'},
- {k:'item',tint:'mint',label:'Something is gone from my car',icon:'package',best:'up',ask:'What is missing, and where was it?'},
- {k:'charge',tint:'sky',label:'I was charged wrongly',icon:'credit-card',best:'refund',ask:'What should it have been?'},
- {k:'other',tint:'amber',label:'Something else',icon:'help-circle',best:'feedback',ask:'Tell us what happened'}];
-const ANSWERS={fix:{title:'Fix it now',detail:'Send someone to help',icon:'tool',tint:'sky'},refund:{title:'Refund an amount',detail:'Your limit is Rs 2,000',icon:'credit-card',tint:'mint'},feedback:{title:'Save as feedback',detail:'Thank the guest and close it',icon:'message-square',tint:'amber'},up:{title:'Send higher up',detail:'The parking manager calls the guest',icon:'arrow-up-right',tint:'violet'}};
+ {k:'damage',tint:'grey',label:'My car is damaged',icon:'alert-triangle',best:'refund',ask:'Where is the mark?',photo:1},
+ {k:'late',tint:'grey',label:'My car is taking too long',icon:'clock',best:'fix',ask:'Anything we should know?'},
+ {k:'wrong',tint:'grey',label:'This is not my car',icon:'repeat',best:'fix',ask:'What did we bring you?'},
+ {k:'key',tint:'grey',label:'My key is missing',icon:'key',best:'fix',ask:'Anything we should know?'},
+ {k:'item',tint:'grey',label:'Something is gone from my car',icon:'package',best:'up',ask:'What is missing, and where was it?'},
+ {k:'charge',tint:'grey',label:'I was charged wrongly',icon:'credit-card',best:'refund',ask:'What should it have been?'},
+ {k:'other',tint:'grey',label:'Something else',icon:'help-circle',best:'feedback',ask:'Tell us what happened'}];
+const ANSWERS={fix:{title:'Fix it now',detail:'Send someone to help',icon:'tool',tint:'grey'},refund:{title:'Refund an amount',detail:'Your limit is Rs 2,000',icon:'credit-card',tint:'grey'},feedback:{title:'Save as feedback',detail:'Thank the guest and close it',icon:'message-square',tint:'grey'},up:{title:'Send higher up',detail:'The parking manager calls the guest',icon:'arrow-up-right',tint:'grey'}};
 const issueType=k=>ISSUES.find(i=>i.k===k);
 const PICKUPS=['Main entrance','Lobby side door','Basement lift'];
 
@@ -25,7 +25,7 @@ function seed(){const t=now();const c=(id,plate,car,spot,key,valet,inMin,x={})=>
   c(1,'KA 51 HC 0926','Blue, manual','B1, 08',19,'Joseph',131,{status:'Waiting',askAt:t-9*MIN,help:{by:'Imran',what:'Cannot find the key',at:t-5*MIN}}),
   c(2,'KA 03 NB 7710','White, automatic','B2, 03',44,'Anil',96,{status:'On the way',askAt:t-14*MIN,by:'Anil'}),
   c(3,'KA 01 MX 3308','Black, automatic','B2, 09',12,'Sameer',74,{status:'Waiting',askAt:t-3*MIN}),
-  c(4,'KA 04 JK 6125','Red, manual','G, 05',8,'Divya',52,{status:'Ready',askAt:t-11*MIN,by:'Divya',paid:'UPI'}),
+  c(4,'KA 04 JK 6125','Red, manual','G, 05',8,'Sameer',152,{status:'Ready',askAt:t-17*MIN,by:'Divya',paid:'UPI',proof:'img/close-red-arrival.jpg',log:[[t-152*MIN,'Sameer took 4 photos'],[t-150*MIN,'Guest confirmed the photos'],[t-145*MIN,'Sameer parked at G, 05'],[t-17*MIN,'Guest asked for the car'],[t-9*MIN,'Divya is at Main entrance'],[t-6*MIN,'Guest reported damage']]}),
   c(5,'KA 02 KL 9047','Grey, automatic','B2, 07',31,'Imran',188,{paid:'Card'}),
   c(6,'TN 09 CB 4471','White, manual','B2, 18',22,'Anil',143),
   c(7,'KA 05 NA 1290','Silver, automatic','B1, 15',17,'Sameer',121,{paid:'UPI'}),
@@ -39,10 +39,10 @@ function seed(){const t=now();const c=(id,plate,car,spot,key,valet,inMin,x={})=>
   c(15,'KA 05 LS 9903','Silver, manual','B3, 16',58,'Sameer',39,{confirmed:false}),
   c(16,'KA 02 GD 4415','Green, automatic','B2, 12',24,'Imran',28)];
  return {v:1,cars,nextId:17,
-  issues:[{id:1,car:1,k:'key',at:t-4*MIN,note:'I have a flight at 11',status:'Open'},{id:2,car:2,k:'late',at:t-2*MIN,note:'',status:'Open'},
+  issues:[{id:5,car:4,k:'damage',at:t-6*MIN,note:'New scratches by the front wheel',photo:'img/close-red-now.jpg',proofKey:'red',status:'Open'},{id:1,car:1,k:'key',at:t-4*MIN,note:'I have a flight at 11',status:'Open'},{id:2,car:2,k:'late',at:t-2*MIN,note:'',status:'Open'},
    {id:3,plate:'KA 02 AB 7719',k:'charge',at:t-95*MIN,note:'Charged twice',status:'Settled',answer:{k:'refund',amount:150,reason:'You were charged twice',at:t-92*MIN}},
    {id:4,plate:'KA 01 MJ 5531',k:'wrong',at:t-160*MIN,note:'',status:'Settled',answer:{k:'fix',reason:'We brought the right car in 6 minutes',at:t-158*MIN}}],
-  nextIssue:5,base:{cars:62,UPI:38*FEE,Card:9*FEE,Cash:15*FEE,tips:2140,refunds:150},counted:'',hero:null};}
+  nextIssue:6,base:{cars:62,UPI:38*FEE,Card:9*FEE,Cash:15*FEE,tips:2140,refunds:150},counted:'',hero:null};}
 
 let S;
 function load(){try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}if(!S||S.v!==1){S=seed();save();}}
@@ -50,9 +50,16 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){/* sto
 const car=id=>S.cars.find(c=>c.id===+id);
 const hero=()=>car(S.hero);
 const log=(c,text,t=now())=>c.log.push([t,text]);
+/* The arrival photo that belongs next to the guest's photo */
+const proofOf=c=>c.proof||(c.photos?(c.sample?CLOSE:c.photos['Right side']||c.photos.Front||Object.values(c.photos)[0]):null);
+const pathN=i=>({Open:2,Answered:3,'Sent higher up':2,Settled:4})[i.status];
+/* Open issues on cars this valet parked or returned */
+const valetIssues=v=>S.issues.filter(i=>i.car&&!i.vdone&&(car(i.car).valet===v||car(i.car).by===v||i.who===v));
 const carIssue=c=>c&&[...S.issues].reverse().find(i=>i.car===c.id&&!i.seen);
 const plateOf=i=>i.car?car(i.car).plate:i.plate;
 const openIssues=()=>S.issues.filter(i=>i.status==='Open').sort((a,b)=>a.at-b.at);
+/* Who is signed in. Shown at the top of the side panel and on My jobs */
+const STAFF={Meera:{full:'Meera Iyer',role:'Valet manager',shift:'3 pm to 11 pm',id:'VM 1042'},Sameer:{full:'Sameer Khan',role:'Valet',shift:'3 pm to 11 pm',id:'V 204'}};
 const VALETS=['Sameer','Imran','Anil','Divya','Joseph','Ravi'];
 const LEVELS=['G','B1','B2','B3'], PAINTS=['orange','silver','white','black','grey','red','blue','green'];
 /* Cars in and out for each hour. Sample numbers. */
@@ -64,7 +71,7 @@ const valetJob=v=>S.cars.find(c=>c.by===v&&['Valet assigned','On the way','Ready
 function makeHero(minsAgo=12){if(hero())return hero();const t=now()-minsAgo*MIN;const c={id:S.nextId++,plate:HERO,car:'Orange, automatic',hue:'orange',spot:'B2, 14',key:27,valet:'Sameer',inAt:t,status:'Parked',paid:false,confirmed:false,phone:'98450 04182',code:'4729',photos:{...SAMPLE},sample:true,log:[]};
  log(c,'Sameer took 4 photos',t);log(c,'Parked at B2, 14',t+8*MIN);S.cars.unshift(c);S.hero=c.id;return c;}
 /* Jump straight to a reported scratch */
-function makeDamage(){S=seed();const c=makeHero(142);const t=now();c.log=[[t-142*MIN,'Sameer took 4 photos'],[t-140*MIN,'Guest confirmed them'],[t-134*MIN,'Parked at B2, 14'],[t-18*MIN,'Guest asked for the car'],[t-9*MIN,'Imran returned the car'],[t-6*MIN,'Guest reported damage']];c.confirmed=true;c.status='Returned';c.by='Imran';c.paid='UPI';
+function makeDamage(){S=seed();const c=makeHero(142);const t=now();c.log=[[t-142*MIN,'Sameer took 4 photos'],[t-140*MIN,'Guest confirmed them'],[t-134*MIN,'Parked at B2, 14'],[t-18*MIN,'Guest asked for the car'],[t-9*MIN,'Sameer returned the car'],[t-6*MIN,'Guest reported damage']];c.confirmed=true;c.status='Returned';c.by='Sameer';c.paid='UPI';
  S.issues.push({id:S.nextIssue++,car:c.id,k:'damage',at:t-6*MIN,note:'New scratches near the front wheel',photo:SCRATCH,sample:true,status:'Open'});save();}
 
 /* Other valets move their cars on their own so the story never gets stuck */
